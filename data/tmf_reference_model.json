@@ -1,0 +1,58 @@
+{
+  "model_name": "Simplified TMF Reference Model (based on DIA TMF Reference Model v3)",
+  "zones": [
+    {
+      "zone_id": "01",
+      "zone_name": "Trial Management",
+      "artifacts": [
+        {"artifact_id": "01.01", "name": "Trial Master File Plan", "required": true},
+        {"artifact_id": "01.02", "name": "Trial Status Report", "required": false}
+      ]
+    },
+    {
+      "zone_id": "02",
+      "zone_name": "Central Trial Documents",
+      "artifacts": [
+        {"artifact_id": "02.01", "name": "Protocol and Amendments", "required": true},
+        {"artifact_id": "02.02", "name": "Investigator's Brochure", "required": true},
+        {"artifact_id": "02.03", "name": "Informed Consent Form (ICF)", "required": true}
+      ]
+    },
+    {
+      "zone_id": "03",
+      "zone_name": "IRB or IEC and Other Approvals",
+      "artifacts": [
+        {"artifact_id": "03.01", "name": "IRB/IEC Approval Letter (Initial)", "required": true},
+        {"artifact_id": "03.02", "name": "IRB/IEC Approval Letter (Continuing Review)", "required": true},
+        {"artifact_id": "03.03", "name": "IRB/IEC Approved ICF", "required": true},
+        {"artifact_id": "03.04", "name": "IRB/IEC Membership List", "required": false}
+      ]
+    },
+    {
+      "zone_id": "04",
+      "zone_name": "Site Management",
+      "artifacts": [
+        {"artifact_id": "04.01", "name": "Delegation of Authority Log", "required": true},
+        {"artifact_id": "04.02", "name": "FDA Form 1572 or Equivalent", "required": true},
+        {"artifact_id": "04.03", "name": "Investigator CV", "required": true},
+        {"artifact_id": "04.04", "name": "Investigator Medical License", "required": true}
+      ]
+    },
+    {
+      "zone_id": "05",
+      "zone_name": "IP and Trial Supplies",
+      "artifacts": [
+        {"artifact_id": "05.01", "name": "Drug Accountability Log", "required": true},
+        {"artifact_id": "05.02", "name": "Shipment Records", "required": false}
+      ]
+    },
+    {
+      "zone_id": "06",
+      "zone_name": "Safety Reporting",
+      "artifacts": [
+        {"artifact_id": "06.01", "name": "Safety Management Plan", "required": true},
+        {"artifact_id": "06.02", "name": "SAE Reports", "required": false}
+      ]
+    }
+  ]
+}

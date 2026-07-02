@@ -1,0 +1,34 @@
+PROTOCOL: SYNTH-001
+Title: A Phase 2, Randomized, Double-Blind Study of Drug X for the Treatment of Condition Y
+Version: 2.0 (Amendment 1)
+Date: 2025-06-10
+Sponsor: Fictional Therapeutics, Inc. (synthetic entity, not a real company)
+
+SUMMARY OF CHANGES FROM VERSION 1.0:
+- Added a 12-lead ECG at the Baseline and Week 8 visits, based on emerging cardiac
+  safety signals observed in a related compound.
+- Added "dizziness" and "mild QT interval prolongation" to the known risk profile.
+- Extended the blood draw volume at Week 8 to include a PK sample (additional 10 mL).
+
+1. STUDY PROCEDURES
+Subjects will attend Screening, Baseline, Week 4, Week 8, and Week 12 visits.
+At each visit, vital signs and a standard blood chemistry panel will be collected.
+A 12-lead ECG will now be performed at Baseline and Week 8.
+An additional 10 mL blood sample for pharmacokinetic (PK) analysis will be collected
+at Week 8.
+
+2. KNOWN RISKS
+Based on prior studies and updated safety data, Drug X has been associated with the
+following risks:
+- Mild headache
+- Nausea
+- Injection site reaction
+- Dizziness (new)
+- Mild QT interval prolongation, a heart rhythm change detected by ECG (new)
+
+3. STUDY SCHEDULE OF ASSESSMENTS
+Screening: informed consent, medical history, vital signs, blood chemistry panel
+Baseline: vital signs, blood chemistry panel, 12-lead ECG, study drug administration
+Week 4: vital signs, blood chemistry panel
+Week 8: vital signs, blood chemistry panel, 12-lead ECG, PK blood sample (10 mL)
+Week 12 (End of Study): vital signs, blood chemistry panel, exit interview

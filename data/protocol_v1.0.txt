@@ -1,0 +1,22 @@
+PROTOCOL: SYNTH-001
+Title: A Phase 2, Randomized, Double-Blind Study of Drug X for the Treatment of Condition Y
+Version: 1.0
+Date: 2025-01-15
+Sponsor: Fictional Therapeutics, Inc. (synthetic entity, not a real company)
+
+1. STUDY PROCEDURES
+Subjects will attend Screening, Baseline, Week 4, Week 8, and Week 12 visits.
+At each visit, vital signs and a standard blood chemistry panel will be collected.
+
+2. KNOWN RISKS
+Based on prior studies, Drug X has been associated with the following risks:
+- Mild headache
+- Nausea
+- Injection site reaction
+
+3. STUDY SCHEDULE OF ASSESSMENTS
+Screening: informed consent, medical history, vital signs, blood chemistry panel
+Baseline: vital signs, blood chemistry panel, study drug administration
+Week 4: vital signs, blood chemistry panel
+Week 8: vital signs, blood chemistry panel
+Week 12 (End of Study): vital signs, blood chemistry panel, exit interview

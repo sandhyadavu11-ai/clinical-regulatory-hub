@@ -1,0 +1,11 @@
+artifact_id,artifact_name,site,document_date,expiration_date,status,filename
+02.01,Protocol and Amendments,Site 04,2025-06-10,,Filed,protocol_v2.0_amendment.txt
+02.03,Informed Consent Form (ICF),Site 04,2025-01-20,,Filed,icf_v1.0_current.txt
+03.01,IRB/IEC Approval Letter (Initial),Site 04,2025-01-25,2026-01-25,Filed,irb_initial_approval.pdf
+03.02,IRB/IEC Approval Letter (Continuing Review),Site 04,2025-01-25,2025-06-15,Filed,irb_continuing_review_2025.pdf
+04.01,Delegation of Authority Log,Site 04,2025-01-10,,Filed,site04_delegation_log.pdf
+04.02,FDA Form 1572 or Equivalent,Site 04,2025-01-10,,Filed,site04_1572.pdf
+04.03,Investigator CV,Site 04,,,Missing,
+04.04,Investigator Medical License,Site 04,2024-03-01,2026-03-01,Filed,pi_medical_license.pdf
+05.01,Drug Accountability Log,Site 04,2025-06-01,,Filed,site04_drug_accountability.pdf
+06.01,Safety Management Plan,Site 04,2025-01-15,,Filed,safety_management_plan.pdf
