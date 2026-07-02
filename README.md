@@ -1,3 +1,5 @@
+![TMF Completeness dashboard showing gap analysis results](docs/dashboard_screenshot.png)
+
 # Clinical Trial Regulatory Compliance & Documentation Hub
 
 A portfolio project simulating the core day-to-day work of a Clinical Research
@@ -92,3 +94,4 @@ clinical-regulatory-hub/
   guidance updates instead of pasted text
 - Add a second synthetic site to demonstrate cross-site TMF comparison
 - Add PDF metadata extraction so uploaded documents auto-populate the tracking log
+
